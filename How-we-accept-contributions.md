@@ -1,6 +1,6 @@
 ### The contribution process
 
-* For big changes, the contributor communicates with the project via mailing lists or jira tickets to get feedback before submitting code
+* For big changes, the contributor communicates with the project via [mailing lists](http://mailman.openwebosproject.org/mailman/listinfo) or [jira tickets](http://jira.openwebosproject.org) to get feedback before submitting code
 * Contributor adds the [Open webOS DCO signoff](http://www.openwebosproject.org/governance/dco) to each commit message during development
 * Contributor makes a github pull request
 * Maintainer conducts code review, verifies DCO signoff, and asks for adjustments from contributor as necessary
