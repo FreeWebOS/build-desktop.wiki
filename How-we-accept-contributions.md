@@ -18,7 +18,15 @@
 * Your commits will be merged onto the master branch, with your SHA-protected signoff included
 * The maintainer’s identity who accepted your pull request will be recorded in the merge
 * The pull request will be closed
-* Congrats, your contribution is in !
+* **Congrats, your contribution is in !**
 
+### If your existing pull request contains commits that don't have the signoff
+
+One way you can fix this:
+
+* assuming noone has forked from your fork, or you don't mind breaking them
+* use "rebase -i" to edit the existing commit messages (google it)
+* open a new pull request with the fixed commits
+* close the existing pull request, with a comment showing the new one that it's superceded by
 
 If you'd like to discuss what's required, please join us on the [openwebos-general mailing list](http://mailman.openwebosproject.org/mailman/listinfo/openwebos-general), starting with searching the archives on this topic (e.g. google "site:mailman.openwebosproject.org dco signoff").
