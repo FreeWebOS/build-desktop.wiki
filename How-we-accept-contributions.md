@@ -20,7 +20,7 @@
 * The pull request will be closed
 * **Congrats, your contribution is in !**
 
-### If your existing pull request contains commits that don't have the signoff
+### If your existing pull request contains commits that don't have the signoff:
 
 One way you can fix this:
 
