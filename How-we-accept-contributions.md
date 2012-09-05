@@ -20,14 +20,5 @@
 * The pull request will be closed
 * Congrats, your contribution is in !
 
-### If you forget to put the DCO signoff into your commit messages before creating the pull request:
-
-Here’s one way to fix it up:
-
-* Create a topic branch (git checkout)
-* Fetch the changes you want (git pull)
-* Commit again, with the signoff
-
-(This assumes you’re the only person who has made commits within the set you’re submitting, since this will not change your existing commits, only add an additional one)
 
 If you'd like to discuss what's required, please join us on the [openwebos-general mailing list](http://mailman.openwebosproject.org/mailman/listinfo/openwebos-general), starting with searching the archives on this topic (e.g. google "site:mailman.openwebosproject.org dco signoff").
