@@ -1,4 +1,4 @@
-Build shortcut repository. Originally served as a "desktop build" in OpenWebOS. Since FreeWebOS tries to cut out the extra infrastructure needed to do "embedded" build this would be a general build shorthand.
+Build shortcut repository. Originally served as a "desktop build" in OpenWebOS. Since FreeWebOS tries to cut out the extra infrastructure needed to do "embedded" build this would then serve as a shorthand to build all components at once.
 
 ## Goals
 
