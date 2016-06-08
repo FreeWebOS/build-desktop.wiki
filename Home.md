@@ -1,5 +1,12 @@
-Welcome to the build-desktop wiki!
+Build shortcut repository. Originally served as a "desktop build" in OpenWebOS. Since FreeWebOS tries to cut out the extra infrastructure needed to do "embedded" build this would be a general build shorthand.
 
-Please visit the Open webOS site for information on how we accept contributions.
+## Goals
 
-https://www.openwebosproject.org/community/accept/
+- Provide an easy "bootstrap" environment for new developers
+- Perform minimal CI (download latest sources, build, and run)
+
+## Tasks to do
+
+- Build latest source as opposed to "release" tarballs
+- Automate ordering of dependencies
+- Get rid of handrolled shell scripts
